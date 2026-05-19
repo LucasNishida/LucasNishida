@@ -12,4 +12,4 @@ Engenheiro de Dados em início de carreira, focado em construir pipelines de dad
 - Desenvolvendo projetos práticos de engenharia de dados (ETL e análise).
 - Automatizando fluxos de trabalho e lógica de tomada de decisão com Python com auxilio de Inteligência Artificial.
 
-📫 **Como me encontrar:** [LinkedIn](https://www.linkedin.com/in/lucas-tatsuo-nishida/) | [lucas.t.nishida@gmail.com]
+📫 **Como me encontrar:** [LinkedIn](https://www.linkedin.com/in/lucas-tatsuo-nishida/) | lucas.t.nishida@gmail.com
